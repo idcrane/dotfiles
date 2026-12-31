@@ -67,3 +67,8 @@ if [[ $OSNAME == "Darwin" ]]; then
     alias show='open -R'
 
 fi
+
+
+#====================================================================
+# clear terminal on ssh connection
+[[ $- == *i* ]] && [[ -n "$SSH_CONNECTION" ]] && clear
